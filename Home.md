@@ -8,8 +8,8 @@ The modifications are intentionally basic to give extension builders and solutio
 
 ## Roadmap
 
-Please check Roadmap to understand the scope, implemented and upcoming features.
+Please check [Roadmap](Roadmap) to understand the scope, implemented and upcoming features.
 
 ## Known Issues
 
-Please check the list of Known Issues for released versions.
+Please check the list of [Known Issues](Known-Issues) for released versions.
