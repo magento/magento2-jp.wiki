@@ -32,8 +32,8 @@
 | TODO | Possibility to have default CMS pages per store view for different locales | L |
 | TODO | Possibility to apply configurations presets per store view when locale selected | L |
 | TODO | Translation and localization of Magento sample data | L |  |
-| TODO | Delivery date and time | M |  | 
-| TODO | Cash on Delivery payment method | M |  |
+| Candidat | Delivery date and time | M |  | 
+| Candidat | Cash on Delivery payment method | M |  |
 
 
 ## Milestone 3: Magento core improvements #1
